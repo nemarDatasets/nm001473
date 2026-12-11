@@ -1,0 +1,2 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+B_4	ECOG	n/a	n/a	n/a	2000.0	bipolar (release bp_chanlist)	B	good	n/a	release bipolar channel B_4; HFO-centred clips only (not a continuous recording)

@@ -1,0 +1,47 @@
+{
+  "trial_type": {
+    "Levels": {
+      "ripple_clip": "one release ripple_clip (clip around a detected ripple on this channel)",
+      "fast_ripple_clip": "one release fripple_clip (clip around a detected fast ripple on this channel)"
+    },
+    "LongName": "Event category",
+    "Description": "Primary categorisation of each event: the name or label of the event as stored in the source marker or annotation."
+  },
+  "clip_index": {
+    "Description": "1-based index of the clip in the release cell row of this channel (ripple_clip or fripple_clip)"
+  },
+  "channel": {
+    "Description": "release bipolar channel of the clip"
+  },
+  "release_clip_abs_start": {
+    "Description": "release *_clip_abs_t first value: time of the first clip sample in the block",
+    "Units": "s"
+  },
+  "release_clip_abs_end": {
+    "Description": "release *_clip_abs_t second value: time of the last clip sample in the block",
+    "Units": "s"
+  },
+  "release_event_t_1": {
+    "Description": "release *_clip_event_t first value, as released (meaning and time origin not documented in the record)"
+  },
+  "release_event_t_2": {
+    "Description": "release *_clip_event_t second value, as released"
+  },
+  "n_samples": {
+    "Description": "number of samples of the clip"
+  },
+  "sample": {
+    "Description": "0-based first sample of the clip in this concatenated run",
+    "LongName": "Event sample"
+  },
+  "duration": {
+    "LongName": "Event duration",
+    "Description": "Duration of the event (measured from onset) in seconds. Must be zero, positive, or n/a if unavailable. A zero value indicates an impulse event.",
+    "Units": "s"
+  },
+  "onset": {
+    "LongName": "Event onset",
+    "Description": "Onset (in seconds) of the event, measured from the beginning of the acquisition of the first data point stored in the corresponding recording file. Negative onsets account for events before the first stored data point.",
+    "Units": "s"
+  }
+}

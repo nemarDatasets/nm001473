@@ -1,0 +1,35 @@
+{
+  "Name": "Intra-operative ECoG: HFO-centred clips (Weiss et al. 2018) - DERIVATIVE",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Shennan Weiss"
+  ],
+  "HowToAcknowledge": "Cite the Zenodo record doi:10.5281/zenodo.1242647 (Weiss S, 2018) and Weiss SA et al., 'Visually validated semi-automatic high-frequency oscillation detection aides the delineation of epileptogenic regions during intra-operative electrocorticography', Clinical Neurophysiology 2018, doi:10.1016/j.clinph.2018.06.030.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.1242647",
+    "https://doi.org/10.1016/j.clinph.2018.06.030"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/1242647",
+      "DOI": "10.5281/zenodo.1242647",
+      "Version": "1"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Authors' HFO detection pipeline (release DSP_data_bp structs)",
+      "Description": "Single-channel clips around detected ripples and fast ripples, bipolar montage, 2000 Hz, as released."
+    },
+    {
+      "Name": "dep1023d_conv.py",
+      "Description": "Clips concatenated per (patient, block, channel) into BrainVision float32 runs; release files kept in sourcedata/. Code in code/."
+    }
+  ],
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "Mayo Clinic Institutional Review Board (retrospective study with informed consent waived; Weiss et al. 2018, Clinical Neurophysiology, doi:10.1016/j.clinph.2018.06.030)."
+  ]
+}

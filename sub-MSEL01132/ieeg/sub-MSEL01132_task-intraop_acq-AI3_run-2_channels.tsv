@@ -1,0 +1,2 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+AI_3	ECOG	n/a	n/a	n/a	2000.0	bipolar (release bp_chanlist)	AI	good	n/a	release bipolar channel AI_3; HFO-centred clips only (not a continuous recording)

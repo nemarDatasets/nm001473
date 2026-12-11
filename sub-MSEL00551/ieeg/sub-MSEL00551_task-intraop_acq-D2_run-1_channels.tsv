@@ -1,0 +1,2 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+D_2	ECOG	n/a	n/a	n/a	2000.0	bipolar (release bp_chanlist)	D	good	n/a	release bipolar channel D_2; HFO-centred clips only (not a continuous recording)

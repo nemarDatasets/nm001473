@@ -1,0 +1,14 @@
+{
+  "TaskName": "intraop",
+  "TaskDescription": "Intra-operative electrocorticography during epilepsy surgery (Weiss et al. 2018). Only short single-channel clips centred on automatically detected high-frequency oscillations (ripples, fast ripples) are released; the block recording is not.",
+  "SamplingFrequency": 2000.0,
+  "PowerLineFrequency": "n/a",
+  "SoftwareFilters": "n/a",
+  "iEEGReference": "bipolar montage (release field bp_chanlist)",
+  "iEEGGround": "n/a",
+  "iEEGPlacementScheme": "intra-operative subdural electrocorticography (Weiss et al. 2018)",
+  "ECOGChannelCount": 1,
+  "SEEGChannelCount": 0,
+  "RecordingType": "epoched",
+  "RecordingDuration": 2.814
+}

@@ -1,0 +1,15 @@
+{
+  "release_id": {
+    "Description": "patient_id in the release files (MSEL_<number>_OR)"
+  },
+  "n_blocks": {
+    "Description": "number of distinct intra-operative recording blocks (clip sets) released for this patient"
+  },
+  "n_clips": {
+    "Description": "number of HFO-centred clips (ripple + fast ripple) written for this patient"
+  },
+  "clip_duration_s": {
+    "Description": "summed duration of the clips",
+    "Units": "s"
+  }
+}

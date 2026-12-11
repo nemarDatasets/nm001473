@@ -1,0 +1,3 @@
+onset	duration	trial_type	clip_index	channel	release_clip_abs_start	release_clip_abs_end	release_event_t_1	release_event_t_2	n_samples	sample
+0.0	0.6145	ripple_clip	1	D_1	88.3745	88.9885	-411.079	-411.0615	1229	0
+0.6145	0.6335	ripple_clip	2	D_1	117.5635	118.1965	-381.89	-381.8535	1267	1229

@@ -1,0 +1,6 @@
+onset	duration	trial_type	clip_index	channel	release_clip_abs_start	release_clip_abs_end	release_event_t_1	release_event_t_2	n_samples	sample
+0.0	0.6225	ripple_clip	1	B_3	0.531	1.153	-498.9225	-498.897	1245	0
+0.6225	0.6215	ripple_clip	2	B_3	7.372	7.993	-492.0815	-492.057	1243	1245
+1.244	0.6225	ripple_clip	3	B_3	138.6075	139.2295	-360.846	-360.8205	1245	2488
+1.8665	0.6185	ripple_clip	4	B_3	207.0805	207.6985	-292.373	-292.3515	1237	3733
+2.485	0.616	fast_ripple_clip	1	B_3	7.3725	7.988	-492.6275	-492.012	1232	4970
