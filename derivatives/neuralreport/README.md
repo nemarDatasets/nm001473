@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Intra-operative ECoG: HFO-centred clips (Weiss et al. 2018) - DERIVATIVE`.
+Automated signal quality and feasibility summary for `Visually Validated Semi-Automatic High-Frequency Oscillation Detection Aides The Delineation Of Epileptogenic Regions During Intra-Operative Electrocorticography.`.
 
 - **QC Status**: PASSED
 - **Modality**: IEEG

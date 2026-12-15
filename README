@@ -1,8 +1,8 @@
-# Intra-operative ECoG: HFO-centred clips (Weiss et al. 2018) - DERIVATIVE
+# Visually Validated Semi-Automatic High-Frequency Oscillation Detection Aides The Delineation Of Epileptogenic Regions During Intra-Operative Electrocorticography.
 
 ## What this dataset is
 
-BIDS (derivative) iEEG dataset: Intra-operative ECoG: HFO-centred clips (Weiss et al. 2018) - DERIVATIVE. This deposit contains 17 participant(s); 325 iEEG recording(s); task(s): intraop. Source record: https://zenodo.org/records/1242647.
+BIDS (derivative) iEEG dataset: Visually Validated Semi-Automatic High-Frequency Oscillation Detection Aides The Delineation Of Epileptogenic Regions During Intra-Operative Electrocorticography.. This deposit contains 17 participant(s); 325 iEEG recording(s); task(s): intraop. Source record: https://zenodo.org/records/1242647.
 NEMAR BIDS release of Zenodo record 10.5281/zenodo.1242647. The record is openly released under CC-BY-4.0.
 
 ## THESE ARE HFO-CENTRED CLIPS, NOT CONTINUOUS RECORDINGS
@@ -17,7 +17,7 @@ not analyse a run as a continuous signal, and do not compute rates, background s
 
 ## Citation and contact
 
-Shennan Weiss. "Intra-operative ECoG: HFO-centred clips (Weiss et al. 2018) - DERIVATIVE". https://zenodo.org/records/1242647. This deposit is a preserving BIDS structure BIDS conversion of that release.
+Shennan Weiss. "Visually Validated Semi-Automatic High-Frequency Oscillation Detection Aides The Delineation Of Epileptogenic Regions During Intra-Operative Electrocorticography.". https://zenodo.org/records/1242647. This deposit is a preserving BIDS structure BIDS conversion of that release.
 
 ## Source and licence
 - Zenodo: Shennan Weiss (Thomas Jefferson University), "Visually validated semi-automatic high-frequency oscillation

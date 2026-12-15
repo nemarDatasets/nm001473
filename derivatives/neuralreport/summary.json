@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-11T22:15:33+00:00",
   "dataset_id": "nm000594",
-  "dataset_title": "Intra-operative ECoG: HFO-centred clips (Weiss et al. 2018) - DERIVATIVE",
+  "dataset_title": "Visually Validated Semi-Automatic High-Frequency Oscillation Detection Aides The Delineation Of Epileptogenic Regions During Intra-Operative Electrocorticography.",
   "modality": "ieeg",
   "wrapper_class": "NemarBidsIeeg",
   "tier": "light",

@@ -1,5 +1,5 @@
 {
-  "Name": "Intra-operative ECoG: HFO-centred clips (Weiss et al. 2018) - DERIVATIVE",
+  "Name": "Visually Validated Semi-Automatic High-Frequency Oscillation Detection Aides The Delineation Of Epileptogenic Regions During Intra-Operative Electrocorticography.",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
