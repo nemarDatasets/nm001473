@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Visually Validated Semi-Automatic High-Frequency Oscillation Detection Aides The Delineation Of Epileptogenic Regions During Intra-Operative Electrocorticography.",
-  "description": "A BIDS derivative iEEG dataset of short, single-channel clips cut around automatically detected high-frequency oscillations (ripples and fast ripples) from intra-operative electrocorticography in 17 patients. It accompanies a study showing that visually validated semi-automatic HFO detection helps delineate epileptogenic regions. The clips are discontinuous and do not include the original continuous block recordings. Detection tables and analysis code are also included.",
-  "methods_description": "Intra-operative ECoG was recorded at 2000 Hz and analysed in a bipolar montage. Ripples and fast ripples were detected automatically and cut into short clips (median about 0.6 s). Clips were concatenated per patient, block and channel into BrainVision float32 runs.",
+  "description": "A BIDS derivative iEEG dataset of short, single-channel clips of intra-operative electrocorticography centered on automatically detected high-frequency oscillations (ripples and fast ripples). It includes 17 patients, 325 bipolar-channel runs and 13,605 clips sampled at 2000 Hz, together with detection tables and analysis code. The clips are discontinuous and the full block recordings are not included. The data support a study of visually validated semi-automatic HFO detection for delineating epileptogenic regions.",
+  "methods_description": "Intra-operative ECoG blocks (111-600 s) were processed with the authors' HFO detection pipeline. Clips around detected ripples and fast ripples were extracted from bipolar channels at 2000 Hz. The clips were concatenated per patient, block and channel and converted to float32 BrainVision runs. Detection tables, SVM models and MATLAB analysis code are retained.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
