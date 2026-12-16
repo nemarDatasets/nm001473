@@ -8,7 +8,7 @@ NEMAR BIDS release of Zenodo record 10.5281/zenodo.1242647. The record is openly
 ## THESE ARE HFO-CENTRED CLIPS, NOT CONTINUOUS RECORDINGS
 The upstream Zenodo release contains only short single-channel clips (median about 0.6 s; 2000 Hz) cut around automatically detected
 high-frequency oscillations (ripples and fast ripples), plus detection tables and MATLAB analysis code. This NEMAR BIDS
-revision distributes only the converted float32 BrainVision iEEG clips and per-clip event tables (`sourcedata/` and `code/`
+revision distributes only the converted float32 BrainVision iEEG clips and per-clip event tables (`upstream source (10.5281/zenodo.1242647, not bundled here) and `upstream source (10.5281/zenodo.1242647, not bundled here)
 are not bundled). The intra-operative block recordings the clips were cut from (blocks of 111-600 s) are NOT in the
 upstream release and are NOT in this dataset. Each run
 here is one bipolar channel of one block: that channel's clips concatenated one after another, so every run is
@@ -41,7 +41,7 @@ Shennan Weiss. "Visually Validated Semi-Automatic High-Frequency Oscillation Det
   cast of the upstream float64 value (verified by read-back for every run). Because the upstream float64 values are not
   exact float32 values and are not ADC-quantized, the distributed float32 runs differ from the upstream values by at most
   5.96e-08 relative (standard float32 rounding).
-- Original float64 files and conversion/precision reports (not bundled): neither `sourcedata/` nor `code/` is present in
+- Original float64 files and conversion/precision reports (not bundled): neither `upstream source (10.5281/zenodo.1242647, not bundled here) nor `upstream source (10.5281/zenodo.1242647, not bundled here) is present in
   this revision. The original float64 `.mat` files, event detection tables (`cMSEL_*`, `ezTop_*`), SVM models,
   resected/unresected CSV tables, and MATLAB analysis code are not bundled here and remain available from the pinned Zenodo
   v1 source record (`https://zenodo.org/records/1242647`, `doi:10.5281/zenodo.1242647`, version 1). The internal conversion

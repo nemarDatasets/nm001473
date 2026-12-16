@@ -28,7 +28,7 @@
       "Description": "Clips concatenated per (patient, block, channel) into BrainVision float32 runs (float32 cast of upstream float64 values). Original float64 MAT files are not bundled in this release (available from the pinned Zenodo v1 record doi:10.5281/zenodo.1242647); conversion scripts and conversion/precision reports are not bundled."
     }
   ],
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "EthicsApprovals": [
     "Mayo Clinic Institutional Review Board (retrospective study with informed consent waived; Weiss et al. 2018, Clinical Neurophysiology, doi:10.1016/j.clinph.2018.06.030)."
   ]
