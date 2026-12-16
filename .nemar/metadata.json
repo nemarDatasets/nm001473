@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Visually Validated Semi-Automatic High-Frequency Oscillation Detection Aides The Delineation Of Epileptogenic Regions During Intra-Operative Electrocorticography.",
-  "description": "A BIDS derivative iEEG dataset of short, single-channel clips of intra-operative electrocorticography centered on automatically detected high-frequency oscillations (ripples and fast ripples). It includes 17 patients, 325 bipolar-channel runs and 13,605 clips sampled at 2000 Hz, together with detection tables and analysis code. The clips are discontinuous and the full block recordings are not included. The data support a study of visually validated semi-automatic HFO detection for delineating epileptogenic regions.",
-  "methods_description": "Intra-operative ECoG blocks (111-600 s) were processed with the authors' HFO detection pipeline. Clips around detected ripples and fast ripples were extracted from bipolar channels at 2000 Hz. The clips were concatenated per patient, block and channel and converted to float32 BrainVision runs. Detection tables, SVM models and MATLAB analysis code are retained.",
+  "description": "Derivative BIDS iEEG dataset of short, single-channel intra-operative electrocorticography clips centred on automatically detected high-frequency oscillations (ripples and fast ripples) from 17 patients undergoing epilepsy surgery. Clips are sampled at 2000 Hz in a bipolar montage and accompany a study of visually validated semi-automatic HFO detection for delineating epileptogenic regions. The clips are discontinuous, so they are not suitable for analysis as continuous recordings.",
+  "methods_description": "Intra-operative ECoG blocks were processed with the authors' semi-automatic HFO detection pipeline, which cut single-channel clips around detected ripples and fast ripples in a bipolar montage at 2000 Hz. Clips were concatenated per patient, block and channel and converted to float32 BrainVision files with per-clip event tables.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -11,7 +11,7 @@
   },
   "keywords": [
     {
-      "term": "intracranial EEG"
+      "term": "iEEG"
     },
     {
       "term": "Electrocorticography",
@@ -22,15 +22,15 @@
       "term": "high-frequency oscillations"
     },
     {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
-    },
-    {
       "term": "ripples"
     },
     {
       "term": "fast ripples"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
       "term": "intra-operative recording"
@@ -73,7 +73,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "6a76d7f61c6e0b8f49ae7c7a1945372fa32d2291ccbb2fd93b4f0bf8c7ca9687"
+  "source_hash": "92a519e7840e754c4d0833bb0f6cf409514ba1af69a525e0082d622950031651"
 }
