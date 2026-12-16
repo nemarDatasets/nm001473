@@ -31,5 +31,6 @@
   "Version": "1.0.1",
   "EthicsApprovals": [
     "Mayo Clinic Institutional Review Board (retrospective study with informed consent waived; Weiss et al. 2018, Clinical Neurophysiology, doi:10.1016/j.clinph.2018.06.030)."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001473"
 }
