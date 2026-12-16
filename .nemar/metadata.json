@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Visually Validated Semi-Automatic High-Frequency Oscillation Detection Aides The Delineation Of Epileptogenic Regions During Intra-Operative Electrocorticography.",
-  "description": "Derivative BIDS iEEG dataset of short, single-channel intra-operative electrocorticography clips centred on automatically detected high-frequency oscillations (ripples and fast ripples) from 17 patients undergoing epilepsy surgery. Clips are sampled at 2000 Hz in a bipolar montage and accompany a study of visually validated semi-automatic HFO detection for delineating epileptogenic regions. The clips are discontinuous, so they are not suitable for analysis as continuous recordings.",
-  "methods_description": "Intra-operative ECoG blocks were processed with the authors' semi-automatic HFO detection pipeline, which cut single-channel clips around detected ripples and fast ripples in a bipolar montage at 2000 Hz. Clips were concatenated per patient, block and channel and converted to float32 BrainVision files with per-clip event tables.",
+  "description": "A BIDS derivative iEEG dataset of intra-operative electrocorticography clips centred on automatically detected high-frequency oscillations (ripples and fast ripples) from 17 epilepsy surgery patients. Each run holds the concatenated single-channel bipolar clips (2000 Hz) from one recording block, with per-clip event tables. The data support visually validated semi-automatic HFO detection to help delineate epileptogenic regions. They are discontinuous clips, not continuous recordings.",
+  "methods_description": "Intra-operative ECoG was recorded in a bipolar montage at 2000 Hz. Ripples and fast ripples were detected with the authors' semi-automatic pipeline, and short single-channel clips (median about 0.6 s) were cut around each detected event. The clips were converted to float32 BrainVision files with per-clip event tables.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -14,9 +14,7 @@
       "term": "iEEG"
     },
     {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+      "term": "electrocorticography"
     },
     {
       "term": "high-frequency oscillations"
@@ -76,5 +74,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "92a519e7840e754c4d0833bb0f6cf409514ba1af69a525e0082d622950031651"
+  "source_hash": "62b0aeb684e1e4d7aac17f4acbd5719a8b4e33c57adcdbd3e4a3807bf03e8dd1"
 }
