@@ -6,9 +6,11 @@ BIDS (derivative) iEEG dataset: Visually Validated Semi-Automatic High-Frequency
 NEMAR BIDS release of Zenodo record 10.5281/zenodo.1242647. The record is openly released under CC-BY-4.0.
 
 ## THESE ARE HFO-CENTRED CLIPS, NOT CONTINUOUS RECORDINGS
-The release contains only short single-channel clips (median about 0.6 s; 2000 Hz) cut around automatically detected
-high-frequency oscillations (ripples and fast ripples), plus the detection tables and analysis code. The intra-operative
-block recordings the clips were cut from (blocks of 111-600 s) are NOT in the release and are NOT in this dataset. Each run
+The upstream Zenodo release contains only short single-channel clips (median about 0.6 s; 2000 Hz) cut around automatically detected
+high-frequency oscillations (ripples and fast ripples), plus detection tables and MATLAB analysis code. This NEMAR BIDS
+revision distributes only the converted float32 BrainVision iEEG clips and per-clip event tables (`sourcedata/` and `code/`
+are not bundled). The intra-operative block recordings the clips were cut from (blocks of 111-600 s) are NOT in the
+upstream release and are NOT in this dataset. Each run
 here is one bipolar channel of one block: that channel's clips concatenated one after another, so every run is
 discontinuous at every clip boundary (`RecordingType` = epoched); clips of one channel can overlap in time in the block (for
 example a ripple clip and a fast-ripple clip of the same event), and the gaps between clips are not recorded anywhere. Do
@@ -34,22 +36,26 @@ Shennan Weiss. "Visually Validated Semi-Automatic High-Frequency Oscillation Det
 - File names: `sub-<pt>_task-intraop_acq-<channel>_run-<block>_ieeg`; `<channel>` = release bipolar channel label without
   the underscore; `<block>` = release `file_block`. Where the dsp_ and meta_dsp_ copies of one block hold DIFFERENT clip sets
   (MSEL_00792 block 2, MSEL_00962 block 1), both are written, with `dsp` or `meta` appended to the acq label. Identical copies
-  (20 files) are written once; code/conversion_report.json lists every source file per run.
-- Values: float32 BrainVision. Each value equals the float32 cast of the release float64 value (read back for every run).
-  The release values are not float32-representable and not ADC-quantized (code/precision_report.json), so the runs differ
-  from the release by at most 5.96e-08 relative (float32 rounding). The EXACT float64 values are kept, byte for byte, in
-  stated in the record (`n/a`).
+  (20 files) were deduplicated and written once during conversion.
+- Values and precision: distributed signals are IEEE **float32** BrainVision files. Each written value equals the float32
+  cast of the upstream float64 value (verified by read-back for every run). Because the upstream float64 values are not
+  exact float32 values and are not ADC-quantized, the distributed float32 runs differ from the upstream values by at most
+  5.96e-08 relative (standard float32 rounding).
+- Original float64 files and conversion/precision reports (not bundled): neither `sourcedata/` nor `code/` is present in
+  this revision. The original float64 `.mat` files, event detection tables (`cMSEL_*`, `ezTop_*`), SVM models,
+  resected/unresected CSV tables, and MATLAB analysis code are not bundled here and remain available from the pinned Zenodo
+  v1 source record (`https://zenodo.org/records/1242647`, `doi:10.5281/zenodo.1242647`, version 1). The internal conversion
+  and precision reports (`conversion_report.json`, `precision_report.json`) and conversion script (`dep1023d_conv.py`)
+  generated during packaging are not bundled in this release and are not separately published.
 - `events.tsv`: one row per clip: `ripple_clip` / `fast_ripple_clip`, release clip index, channel, the release
   `*_clip_abs_t` (time of the first and last clip sample in the block, s) and the two `*_clip_event_t` values as released.
-  (cMSEL_, ezTop_: RonO / TRonS / FRonS event start/finish/frequency/power), SVM models, resected/unresected CSV tables and
-  the MATLAB analysis code. MAT files: only the MAT text-header creation day set to 01; data bytes identical. In the
-  MATLAB code copies, full dates in comments are written as `[date omitted] <year>` (1 occurrence(s)); nothing else changed.
 - No electrode coordinates and no demographic data are in the release. `PowerLineFrequency` is not stated (`n/a`).
 
 ## Review notes (Julien Gadonneix report, Oct 2026)
 
-- `meta_dsp_MSEL_01132_OR_bp_2.mat` is a content copy of `bp_3` (identical to `dsp_MSEL_01132_OR_bp_3.mat`); it was written once,
-  as block 3 (code/conversion_report.json, `identical_copies`). Block 2 of MSEL_01132 comes from `dsp_MSEL_01132_OR_bp_2.mat` only.
+- `meta_dsp_MSEL_01132_OR_bp_2.mat` is a content copy of `bp_3` (identical to `dsp_MSEL_01132_OR_bp_3.mat`); it was deduplicated
+  and written once, as block 3 (internal conversion report not bundled in this release). Block 2 of MSEL_01132 comes from
+  `dsp_MSEL_01132_OR_bp_2.mat` only.
 - **Count once:** for MSEL_00792 block 2 and MSEL_00962 block 1 both clip sets are written (`<channel>` and `<channel>meta`); they come
   from the same block and their clips may overlap in time, so durations of the two versions must not be added.
 
